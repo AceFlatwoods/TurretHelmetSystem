@@ -8,6 +8,12 @@ Helmet Bot combines computer vision, machine learning, and physical actuation to
 
 The system runs on a laptop (vision + decision logic) connected over serial to an Arduino (servo and laser control).
 
+## Visual Evidences
+| Image 1 | Image 2 | Image 3 |
+| :---: | :---: | :---: |
+| ![LaserPoint01](<img width="250" alt="image" src="https://github.com/user-attachments/assets/8f08bfdf-a747-4644-97af-351659a909b6" />) | ![LaserPoint02](<img width="250" alt="image" src="https://github.com/user-attachments/assets/eb12d82c-8da4-4ade-a6d4-23d3dcb93551" />) | ![LaserPoint03](<img width="250" alt="image" src="https://github.com/user-attachments/assets/5681855c-45ef-4ff4-ba26-87997dcc8dfc" />) |
+| System pointing at someone | System pointing at someone again | System ignoring person with helmet and pointing at someone without one |
+
 ## How It Works
 
 1. **Capture** — OpenCV reads frames from the webcam.
